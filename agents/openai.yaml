@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Ex Persona & Timeline"
+  short_description: "Build ex personas and local Instagram simulations"
+  default_prompt: "Use $create-ex to import my relationship material and build a private persona or local Instagram simulation."
